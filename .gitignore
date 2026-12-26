@@ -1,0 +1,34 @@
+# STM32CubeIDE workspace state and generated build outputs
+.metadata/
+RemoteSystemsTempFiles/
+Debug/
+Release/
+build/
+!hardware/rev-a/build/
+*.elf
+*.o
+*.d
+*.su
+*.map
+*.list
+*.bin
+*.hex
+*.launch
+# Keep .project, .cproject, .settings/, linker scripts, .ioc and startup sources.
+
+# Local Python state
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+# Local KiCad state and editor backups
+*.kicad_prl
+*-backups/
+~*.lck
+*.bak
+_autosave-*
+fp-info-cache
+# OS files
+.DS_Store
+Thumbs.db

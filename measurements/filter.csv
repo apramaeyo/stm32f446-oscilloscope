@@ -1,0 +1,6 @@
+date,firmware_commit,frequency_hz,ideal_gain,baseline_vpp,filtered_vpp,measured_gain,raw_file,notes
+,,100,0.9357,,,,,
+,,250,0.7277,,,,,
+,,500,0.4686,,,,,
+,,1000,0.2564,,,,,
+,,2000,0.1315,,,,,
