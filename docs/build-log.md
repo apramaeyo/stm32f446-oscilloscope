@@ -30,3 +30,30 @@ Remove these surrounding comment markers from your new entry.
 **Next.** State the next experiment.
 
 -->
+
+## Lesson 01 – GPIO and LED Blinking
+
+Date: 2026-12-27
+Firmware commit: 9627c49
+Status: Completed
+
+### Objective
+Control the onboard LED using register-level programming.
+
+### Concepts learned
+- Memory-mapped registers
+- Volatile pointers
+- Bitwise operations
+- GPIO clock configuration
+
+### Testing
+- Board: NUCLEO-F446RE
+- Pin: PA5
+- Result: LED blinks successfully.
+
+### Problems encountered
+- Incorrect bit masking.
+- Learned how to calculate masks using bit shifting.
+
+### Next step
+Implement USART2 communication.
