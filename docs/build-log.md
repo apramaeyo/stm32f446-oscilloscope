@@ -57,3 +57,43 @@ Control the onboard LED using register-level programming.
 
 ### Next step
 Implement USART2 communication.
+
+## Lesson 02 – USART2 Communication
+
+Date: 2026-12-28
+
+### Objective
+Transmit text from the STM32F446RE to a PC using
+register-level USART2 programming.
+
+### Hardware configuration
+- MCU – STM32F446RE
+- TX – PA2
+- RX – PA3
+- Alternate function – AF7
+- Baud rate – 115200
+- Interface – ST-LINK Virtual COM Port
+
+### Concepts learned
+- AHB1 and APB1 peripheral clocks
+- GPIO alternate functions
+- Baud rate calculation
+- UART status and data registers
+- Polling-based transmission
+- Character pointers and strings
+
+### Testing
+- Firmware commit – f0ac98d
+- Expected output – F446 ready
+- Observed output – F446 ready
+- Status – INSERT_STATUS
+
+### Evidence
+
+![USART2 terminal](../media/uart-terminal.png)
+
+### Problems encountered
+-
+
+### Next step
+Implement ADC and DAC loopback.
