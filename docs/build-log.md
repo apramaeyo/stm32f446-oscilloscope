@@ -97,3 +97,58 @@ register-level USART2 programming.
 
 ### Next step
 Implement ADC and DAC loopback.
+
+
+## Lesson 03 – ADC and DAC Loopback
+
+Date: 2027-01-01
+
+### Objective
+
+Generate a DC voltage using the internal DAC and
+measure it using ADC1.
+
+### Hardware
+
+- STM32 NUCLEO-F446RE
+- 1 kΩ series resistor
+- DAC output PA4
+- ADC input PA0
+
+### Configuration
+
+- 12-bit ADC and DAC
+- Software-triggered ADC conversion
+- 28-cycle sampling time
+- 115200 baud USART2
+
+### Concepts learned
+
+- Analog GPIO configuration
+- ADC software triggering
+- EOC flag polling
+- DAC voltage generation
+- Integer-based voltage calculation
+- ADC averaging
+
+### Results
+
+[DC measurements](../measurements/dc.csv)
+
+![Breadboard](../media/lab03-breadboard.jpg)
+
+![Serial output](../media/lab03-uart-2048.png)
+
+### Observations
+
+Add measured variation, voltage differences and
+any debugging steps here.
+
+### Limitations
+
+ADC and DAC share a voltage reference.
+Loopback alone cannot verify absolute accuracy.
+
+### Next milestone
+
+Generate periodic waveforms using TIM6 and DMA.
